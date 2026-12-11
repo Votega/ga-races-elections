@@ -5,7 +5,7 @@
  "description": "Every Georgia race on the ballot and the candidates who qualified for it, by election cycle, as the Secretary of State publishes them.",
  "repo": "Votega/ga-races-elections",
  "publisher": "VoteGA.org",
- "generatedAt": "2026-11-21T01:59:20Z",
+ "generatedAt": "2026-12-11T01:41:15Z",
  "updateCadence": "As the Secretary of State publishes qualifying and ballot changes.",
  "schemaVersion": null,
  "rowCount": 363,
@@ -34,7 +34,7 @@
   {
    "path": "races/2026/races.json",
    "description": "Every race and candidate in the cycle.",
-   "bytes": 1237343
+   "bytes": 1237536
   },
   {
    "path": "races/2026/races.schema.json",
