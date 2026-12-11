@@ -1,0 +1,17 @@
+election,county,countyFips,office,district,party,candidate,votes,electionDay,advanceVoting,absenteeByMail,provisional,contestId,section,electionDate,status
+2026-general-runoff,Chattahoochee,13053,Georgia House of Representatives,151,Republican,Mike Cheokas,236,164,71,1,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Chattahoochee,13053,Georgia House of Representatives,151,Democrat,Ethan Wolfe,132,95,31,6,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Dougherty,13095,Georgia House of Representatives,151,Republican,Mike Cheokas,477,404,62,11,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Dougherty,13095,Georgia House of Representatives,151,Democrat,Ethan Wolfe,499,294,171,34,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Marion,13197,Georgia House of Representatives,151,Republican,Mike Cheokas,822,493,314,15,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Marion,13197,Georgia House of Representatives,151,Democrat,Ethan Wolfe,437,218,191,28,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Schley,13249,Georgia House of Representatives,151,Republican,Mike Cheokas,780,353,412,15,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Schley,13249,Georgia House of Representatives,151,Democrat,Ethan Wolfe,192,90,81,21,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Stewart,13259,Georgia House of Representatives,151,Republican,Mike Cheokas,279,207,69,2,1,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Stewart,13259,Georgia House of Representatives,151,Democrat,Ethan Wolfe,330,216,80,32,2,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Sumter,13261,Georgia House of Representatives,151,Republican,Mike Cheokas,1305,838,442,25,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Sumter,13261,Georgia House of Representatives,151,Democrat,Ethan Wolfe,1477,706,643,128,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Terrell,13273,Georgia House of Representatives,151,Republican,Mike Cheokas,760,493,245,22,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Terrell,13273,Georgia House of Representatives,151,Democrat,Ethan Wolfe,682,327,240,115,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Webster,13307,Georgia House of Representatives,151,Republican,Mike Cheokas,376,167,184,25,0,state-house-district-151,state-house,2026-12-01,certified
+2026-general-runoff,Webster,13307,Georgia House of Representatives,151,Democrat,Ethan Wolfe,169,115,47,7,0,state-house-district-151,state-house,2026-12-01,certified

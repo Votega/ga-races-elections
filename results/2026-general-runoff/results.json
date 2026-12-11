@@ -1,0 +1,51 @@
+{
+ "metadata": {
+  "election": "2026-general-runoff",
+  "title": "Georgia 2026 General Election Runoff Results",
+  "electionDate": "2026-12-01",
+  "status": "certified",
+  "source": "Georgia Secretary of State",
+  "resultsPage": "https://www.votega.org/ga-general-2026-runoff-results/",
+  "generatedAt": "2026-12-08T20:15:37+00:00",
+  "schemaVersion": "1.1.0",
+  "contestCount": 1,
+  "countyResults": true
+ },
+ "contests": [
+  {
+   "contestId": "state-house-district-151",
+   "section": "state-house",
+   "office": "Georgia House of Representatives",
+   "district": 151,
+   "contestParty": null,
+   "outcome": "decided",
+   "totalVotes": 8953,
+   "candidates": [
+    {
+     "candidate": "Mike Cheokas",
+     "party": "Republican",
+     "votes": 5035,
+     "incumbent": true,
+     "winner": true,
+     "advancedToRunoff": false,
+     "electionDay": 3119,
+     "advanceVoting": 1799,
+     "absenteeByMail": 116,
+     "provisional": 1
+    },
+    {
+     "candidate": "Ethan Wolfe",
+     "party": "Democrat",
+     "votes": 3918,
+     "incumbent": false,
+     "winner": false,
+     "advancedToRunoff": false,
+     "electionDay": 2061,
+     "advanceVoting": 1484,
+     "absenteeByMail": 371,
+     "provisional": 2
+    }
+   ]
+  }
+ ]
+}
