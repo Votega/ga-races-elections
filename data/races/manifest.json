@@ -34,7 +34,7 @@
   {
    "path": "races/2026/races.json",
    "description": "Every race and candidate in the cycle.",
-   "bytes": 1237536
+   "bytes": 1237207
   },
   {
    "path": "races/2026/races.schema.json",
